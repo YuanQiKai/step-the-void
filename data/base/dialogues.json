@@ -1,0 +1,52 @@
+[
+  {
+    "graphId": "dlg_main_act1_gate",
+    "title": "霜烬古墟石碑初探",
+    "entryNodeId": "node_intro",
+    "nodes": [
+      {
+        "nodeId": "node_intro",
+        "speakerNpcId": "npc_core_shen_qinghe",
+        "text": "石碑上有残留的灵纹阵眼，若神识够强或身负雷火灵根，或能直接窥破暗门。",
+        "fallbackBaseNodeId": "node_intro",
+        "options": [
+          {
+            "optionId": "opt_sense_check",
+            "label": "【神识检定 >= 35】以神识探入阵眼",
+            "condition": "DivineSense >= 35",
+            "nextNodeId": "node_secret_path",
+            "rewardFlag": "flag_ruin_secret_opened"
+          },
+          {
+            "optionId": "opt_root_check",
+            "label": "【灵根检定：火/雷】引灵力强燃碑纹",
+            "condition": "HasRoot(Fire) || HasRoot(Thunder)",
+            "nextNodeId": "node_secret_path",
+            "rewardFlag": "flag_ruin_force_opened"
+          },
+          {
+            "optionId": "opt_normal",
+            "label": "绕行石碑外侧小道",
+            "condition": "",
+            "nextNodeId": "node_normal_path",
+            "rewardFlag": ""
+          }
+        ]
+      },
+      {
+        "nodeId": "node_secret_path",
+        "speakerNpcId": "npc_core_shen_qinghe",
+        "text": "石门轰然洞开，内殿隐约传出古宝灵韵。",
+        "fallbackBaseNodeId": "node_intro",
+        "options": []
+      },
+      {
+        "nodeId": "node_normal_path",
+        "speakerNpcId": "npc_core_shen_qinghe",
+        "text": "稳妥起见，我们先沿外廊查探敌情。",
+        "fallbackBaseNodeId": "node_intro",
+        "options": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "npcId": "npc_core_shen_qinghe",
+    "name": "沈清禾",
+    "tier": "CoreStory",
+    "isStoryProtected": true,
+    "sectId": "sect_qingyun_sword",
+    "realmMajor": 1,
+    "realmSubLayer": 6,
+    "spiritRootElement": "Ice",
+    "defaultWeaponTemplateId": "weapon_longsword_t1",
+    "bio": "青岚剑阁内门师姐，沉静果决，主修玄冰御剑之道。"
+  },
+  {
+    "npcId": "npc_core_lin_cang",
+    "name": "林沧",
+    "tier": "CoreStory",
+    "isStoryProtected": true,
+    "sectId": "sect_chiyan_hall",
+    "realmMajor": 1,
+    "realmSubLayer": 8,
+    "spiritRootElement": "Earth",
+    "defaultWeaponTemplateId": "weapon_heavy_blade_t1",
+    "bio": "赤岩炼体堂护法弟子，重刀体修，擅长阵前牵制强敌。"
+  },
+  {
+    "npcId": "npc_core_su_wanning",
+    "name": "苏晚宁",
+    "tier": "CoreStory",
+    "isStoryProtected": true,
+    "sectId": "sect_qingyun_sword",
+    "realmMajor": 1,
+    "realmSubLayer": 5,
+    "spiritRootElement": "Fire",
+    "defaultWeaponTemplateId": "weapon_spirit_fan_t2",
+    "bio": "星渊商盟客卿女修，精于阵纹考据与离火法扇。"
+  }
+]

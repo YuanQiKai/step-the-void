@@ -1,0 +1,11 @@
+[
+  { "slot": "Chest", "name": "胸甲", "defenseWeight": 0.22, "affixPoolId": "pool_armor_core" },
+  { "slot": "Legs", "name": "护腿", "defenseWeight": 0.16, "affixPoolId": "pool_armor_core" },
+  { "slot": "Head", "name": "冠帽", "defenseWeight": 0.14, "affixPoolId": "pool_armor_core" },
+  { "slot": "Shoulders", "name": "护肩", "defenseWeight": 0.12, "affixPoolId": "pool_armor_core" },
+  { "slot": "Waist", "name": "腰带", "defenseWeight": 0.10, "affixPoolId": "pool_armor_core" },
+  { "slot": "Feet", "name": "履靴", "defenseWeight": 0.10, "affixPoolId": "pool_armor_agile" },
+  { "slot": "Hands", "name": "护手", "defenseWeight": 0.08, "affixPoolId": "pool_armor_agile" },
+  { "slot": "Wrists", "name": "护腕", "defenseWeight": 0.04, "affixPoolId": "pool_armor_agile" },
+  { "slot": "Cloak", "name": "披风", "defenseWeight": 0.04, "affixPoolId": "pool_armor_agile" }
+]

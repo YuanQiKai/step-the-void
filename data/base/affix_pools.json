@@ -1,0 +1,51 @@
+[
+  {
+    "poolId": "pool_weapon_universal",
+    "description": "全武器通用池（体法双轨开放，任意武器皆可刷出法系追加与物理词条）",
+    "entries": [
+      { "affixId": "affix_flat_spell_dmg", "name": "附加法术伤害", "statType": "FlatBonusSpellDmg", "isSpellAffix": true, "minValue": 8.0, "maxValue": 28.0, "weight": 120 },
+      { "affixId": "affix_fire_dmg_pct", "name": "离火法伤增幅", "statType": "FireDamagePct", "isSpellAffix": true, "minValue": 0.08, "maxValue": 0.22, "weight": 100 },
+      { "affixId": "affix_ice_dmg_pct", "name": "玄冰法伤增幅", "statType": "IceDamagePct", "isSpellAffix": true, "minValue": 0.08, "maxValue": 0.22, "weight": 90 },
+      { "affixId": "affix_thunder_dmg_pct", "name": "惊雷法伤增幅", "statType": "ThunderDamagePct", "isSpellAffix": true, "minValue": 0.08, "maxValue": 0.22, "weight": 90 },
+      { "affixId": "affix_spell_attack_flat", "name": "灵力威能", "statType": "SpellAttack", "isSpellAffix": true, "minValue": 10.0, "maxValue": 34.0, "weight": 110 },
+      { "affixId": "affix_control_range_pct", "name": "御物射程增幅", "statType": "ControlRangeBonusPct", "isSpellAffix": true, "minValue": 0.06, "maxValue": 0.18, "weight": 85 },
+      { "affixId": "affix_mp_on_hit", "name": "普攻回灵", "statType": "MpOnHit", "isSpellAffix": true, "minValue": 1.0, "maxValue": 4.0, "weight": 75 },
+      { "affixId": "affix_phys_dmg_pct", "name": "物理伤害增幅", "statType": "PhysDamagePct", "isSpellAffix": false, "minValue": 0.08, "maxValue": 0.22, "weight": 110 },
+      { "affixId": "affix_attack_speed_pct", "name": "攻速提升", "statType": "AttackSpeedPct", "isSpellAffix": false, "minValue": 0.06, "maxValue": 0.18, "weight": 100 },
+      { "affixId": "affix_crit_rate", "name": "暴击率", "statType": "CritRate", "isSpellAffix": false, "minValue": 0.03, "maxValue": 0.10, "weight": 95 },
+      { "affixId": "affix_crit_dmg", "name": "暴击伤害", "statType": "CritDamage", "isSpellAffix": false, "minValue": 0.10, "maxValue": 0.30, "weight": 85 },
+      { "affixId": "affix_armor_pen_pct", "name": "破甲穿透", "statType": "ArmorPenPct", "isSpellAffix": false, "minValue": 0.05, "maxValue": 0.16, "weight": 85 },
+      { "affixId": "affix_flat_pen", "name": "固定穿透", "statType": "FlatArmorPen", "isSpellAffix": false, "minValue": 8.0, "maxValue": 26.0, "weight": 80 }
+    ]
+  },
+  {
+    "poolId": "pool_armor_core",
+    "description": "胸腿头肩腰防具池",
+    "entries": [
+      { "affixId": "affix_max_hp_flat", "name": "气血上限", "statType": "MaxHp", "isSpellAffix": false, "minValue": 40.0, "maxValue": 140.0, "weight": 120 },
+      { "affixId": "affix_max_hp_pct", "name": "气血百分比", "statType": "MaxHpPct", "isSpellAffix": false, "minValue": 0.05, "maxValue": 0.15, "weight": 100 },
+      { "affixId": "affix_defense_flat", "name": "基础防御", "statType": "Defense", "isSpellAffix": false, "minValue": 12.0, "maxValue": 42.0, "weight": 110 },
+      { "affixId": "affix_intercept_bonus", "name": "牵制截击增伤", "statType": "InterceptDamageBonusPct", "isSpellAffix": false, "minValue": 0.08, "maxValue": 0.20, "weight": 75 }
+    ]
+  },
+  {
+    "poolId": "pool_armor_agile",
+    "description": "手腕脚披风轻灵词条池",
+    "entries": [
+      { "affixId": "affix_escape_speed", "name": "遁速提升", "statType": "EscapeSpeed", "isSpellAffix": false, "minValue": 4.0, "maxValue": 15.0, "weight": 110 },
+      { "affixId": "affix_agile_as_pct", "name": "身法攻速", "statType": "AttackSpeedPct", "isSpellAffix": false, "minValue": 0.05, "maxValue": 0.14, "weight": 100 },
+      { "affixId": "affix_agile_crit", "name": "要害暴击", "statType": "CritRate", "isSpellAffix": false, "minValue": 0.02, "maxValue": 0.08, "weight": 95 },
+      { "affixId": "affix_break_free_bonus", "name": "挣脱率提升", "statType": "BreakFreeBonusPct", "isSpellAffix": false, "minValue": 0.05, "maxValue": 0.15, "weight": 80 }
+    ]
+  },
+  {
+    "poolId": "pool_accessory",
+    "description": "玉佩与戒指词条池（含神识与回灵）",
+    "entries": [
+      { "affixId": "affix_divine_sense", "name": "神识凝练", "statType": "DivineSense", "isSpellAffix": true, "minValue": 8.0, "maxValue": 28.0, "weight": 120 },
+      { "affixId": "affix_max_mp", "name": "灵力上限", "statType": "MaxMp", "isSpellAffix": true, "minValue": 25.0, "maxValue": 90.0, "weight": 100 },
+      { "affixId": "affix_all_element_pct", "name": "全系神通增幅", "statType": "AllElementDamagePct", "isSpellAffix": true, "minValue": 0.05, "maxValue": 0.15, "weight": 95 },
+      { "affixId": "affix_luck_flat", "name": "福缘气运", "statType": "Luck", "isSpellAffix": false, "minValue": 3.0, "maxValue": 12.0, "weight": 70 }
+    ]
+  }
+]

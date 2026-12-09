@@ -1,0 +1,13 @@
+{
+  "name": "com.wenxian.core",
+  "version": "0.1.0",
+  "displayName": "WenXianTu Core Logic",
+  "description": "Engine-agnostic headless C# (.NET Standard 2.1 / C# 9.0) simulation core for WenXianTu.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "author": {
+    "name": "WenXianTu Core Team"
+  }
+}

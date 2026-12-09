@@ -1,0 +1,55 @@
+[
+  {
+    "setId": "set_qingsong_walker",
+    "name": "青松行者套",
+    "minRarityTier": 3,
+    "requiredRealmTier": 2,
+    "twoPieceDescription": "遁速 +12%，攻速 +8%",
+    "twoPieceBonuses": [
+      { "statType": "EscapeSpeedPct", "value": 0.12 },
+      { "statType": "AttackSpeedPct", "value": 0.08 }
+    ],
+    "fourPieceEffectId": "set4_qingsong_gale",
+    "fourPieceDescription": "普攻叠「疾风」，满 5 层回复 6% 最大灵力并获得 3 秒加速"
+  },
+  {
+    "setId": "set_chiyan_zhenyue",
+    "name": "赤岩镇岳套",
+    "minRarityTier": 4,
+    "requiredRealmTier": 3,
+    "twoPieceDescription": "基础防御 +18%，最大气血 +15%",
+    "twoPieceBonuses": [
+      { "statType": "DefensePct", "value": 0.18 },
+      { "statType": "MaxHpPct", "value": 0.15 }
+    ],
+    "fourPieceEffectId": "set4_chiyan_shield",
+    "fourPieceDescription": "受击或触发 1v1 截击时获得最大气血 10%「灵盾」（8 秒冷却）"
+  },
+  {
+    "setId": "set_liuying_lihuo",
+    "name": "流萤离火套",
+    "minRarityTier": 4,
+    "requiredRealmTier": 3,
+    "twoPieceDescription": "火/木系附加法伤与神通 +15%，神识 +12",
+    "twoPieceBonuses": [
+      { "statType": "FireDamagePct", "value": 0.15 },
+      { "statType": "WoodDamagePct", "value": 0.15 },
+      { "statType": "DivineSense", "value": 12.0 }
+    ],
+    "fourPieceEffectId": "set4_liuying_ignite_crit",
+    "fourPieceDescription": "对灼烧或蚀毒目标攻击暴击率 +25% 并刷新持续伤害"
+  },
+  {
+    "setId": "set_jinghong_poxu",
+    "name": "惊鸿破虚套",
+    "minRarityTier": 5,
+    "requiredRealmTier": 4,
+    "twoPieceDescription": "暴击伤害 +25%，破甲穿透 +15%",
+    "twoPieceBonuses": [
+      { "statType": "CritDamage", "value": 0.25 },
+      { "statType": "ArmorPenPct", "value": 0.15 }
+    ],
+    "fourPieceEffectId": "set4_jinghong_reset_atb",
+    "fourPieceDescription": "击杀目标或打断敌方吟唱后立刻满 ATB 且下一次神通半耗灵"
+  }
+]

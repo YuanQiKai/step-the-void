@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mat_cuiling_sha",
+    "name": "淬灵砂",
+    "category": "RerollMaterial",
+    "rarityTier": 3,
+    "basePriceSpiritStones": 25,
+    "description": "绿、蓝品阶法器限定洗练所需的基础淬炼灵砂。"
+  },
+  {
+    "id": "mat_xuanshu_sui",
+    "name": "玄枢髓",
+    "category": "RerollMaterial",
+    "rarityTier": 5,
+    "basePriceSpiritStones": 120,
+    "description": "紫、橙、古宝与神器高阶词条定向重铸所需的稀有灵髓。"
+  },
+  {
+    "id": "mat_buling_shigao",
+    "name": "补灵石膏",
+    "category": "RepairMaterial",
+    "rarityTier": 2,
+    "basePriceSpiritStones": 10,
+    "repairRatio": 0.50,
+    "description": "野外与坊市常见的法器修补灵膏，可快速恢复破损装备耐久。"
+  },
+  {
+    "id": "mat_xiuqi_fu",
+    "name": "修器符",
+    "category": "RepairMaterial",
+    "rarityTier": 4,
+    "basePriceSpiritStones": 45,
+    "repairRatio": 1.00,
+    "description": "一次将单件法器或古宝耐久完全复原的实用符箓。"
+  },
+  {
+    "id": "belt_huiqi_pill",
+    "name": "回气丹",
+    "category": "BeltPill",
+    "rarityTier": 2,
+    "basePriceSpiritStones": 18,
+    "healHp": 120.0,
+    "restoreMp": 45.0,
+    "cooldownSeconds": 10.0,
+    "description": "腰带丹药：恢复气血与灵力，与其他丹药共享 10 秒冷却。"
+  },
+  {
+    "id": "belt_jinglei_talisman",
+    "name": "惊雷符",
+    "category": "BeltTalisman",
+    "rarityTier": 3,
+    "basePriceSpiritStones": 30,
+    "damage": 95.0,
+    "element": "Thunder",
+    "cooldownSeconds": 3.0,
+    "description": "腰带攻击符箓：瞬发雷击，独立 3 秒冷却。"
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "bag_mid_green",
+    "name": "青纹储物袋",
+    "containerKind": "Bag",
+    "rarityTier": 3,
+    "slotsBonus": 10,
+    "noCombatDurabilityLoss": true,
+    "basePriceSpiritStones": 80
+  },
+  {
+    "id": "bag_high_blue",
+    "name": "云锦储物袋",
+    "containerKind": "Bag",
+    "rarityTier": 4,
+    "slotsBonus": 14,
+    "noCombatDurabilityLoss": true,
+    "basePriceSpiritStones": 220
+  },
+  {
+    "id": "bag_spirit_purple",
+    "name": "玄空百纳袋",
+    "containerKind": "Bag",
+    "rarityTier": 5,
+    "slotsBonus": 20,
+    "noCombatDurabilityLoss": true,
+    "basePriceSpiritStones": 650
+  },
+  {
+    "id": "ring_storage_blue",
+    "name": "沧玉纳虚戒",
+    "containerKind": "Ring",
+    "rarityTier": 4,
+    "slotsBonus": 16,
+    "bonusDivineSense": 6.0,
+    "noCombatDurabilityLoss": true,
+    "basePriceSpiritStones": 500
+  },
+  {
+    "id": "ring_storage_purple",
+    "name": "星渊须弥戒",
+    "containerKind": "Ring",
+    "rarityTier": 5,
+    "slotsBonus": 24,
+    "bonusDivineSense": 14.0,
+    "noCombatDurabilityLoss": true,
+    "basePriceSpiritStones": 1400
+  }
+]
